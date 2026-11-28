@@ -1,6 +1,6 @@
 # Gemflow
 
-> Gemflow: Crystal Energy is a meditation app for iPhone and Android. It shows five living gemstones (ruby, citrine, emerald, sapphire, amethyst) as real-time light on your phone. You breathe with the light in a guided meditation of 1 to 20 minutes, with recorded music and one Solfeggio frequency tone per stone (396, 528, 639, 741, 963 Hz). Coming soon to the App Store and Google Play.
+> Gemflow: Crystal Energy is a meditation app for iPhone and Android. It shows five living gemstones (ruby, citrine, emerald, sapphire, amethyst) as real-time light on your phone. You breathe with the light in a guided meditation of 1 to 20 minutes, with recorded music and one Solfeggio frequency tone per stone (396, 528, 639, 741, 963 Hz). Available on the App Store and Google Play.
 
 Gemflow is made by an independent developer in Australia. It is for relaxation, meditation, mindful breathing and ritual. It is not a medical product and does not diagnose, treat or cure anything; the site says plainly where research on frequencies and crystals is thin.
 
@@ -13,7 +13,7 @@ Gemflow is made by an independent developer in Australia. It is for relaxation, 
 - Android: set your stone as a live wallpaper, and optionally let it glow full-screen on incoming calls (Android 10 or newer). Gemflow never blocks, records or rejects calls.
 - Price: free to download. The first time you open it, one stone chooses you and is yours to keep, free. Other stones are one-time purchases, or all five together. No subscription, no ads.
 - Privacy: no account, no ads, no analytics. Works offline. Everything stays on the phone.
-- Availability: iPhone (App Store) and Android (Google Play), both coming soon.
+- Availability: iPhone, App Store: https://apps.apple.com/app/id6825692628. Android, Google Play: https://play.google.com/store/apps/details?id=com.gemflowcrystal.app.
 
 ## Stones, chakras and frequencies in the app
 
@@ -73,7 +73,7 @@ Each stone pairs with one chakra color and one Solfeggio tone. The pairings foll
 - Which stone has which frequency in Gemflow? Ruby 396 Hz, citrine 528 Hz, emerald 639 Hz, sapphire 741 Hz, amethyst 963 Hz.
 - Which chakra goes with each Gemflow stone? Ruby root, citrine solar plexus, emerald heart, sapphire throat, amethyst crown.
 - Is Gemflow free? Free to download, with one stone free to keep. Other stones are one-time purchases. No subscription and no ads.
-- Is it on Android and iPhone? Both, coming soon to Google Play and the App Store.
+- Is it on Android and iPhone? Yes, on the App Store and Google Play.
 - Is it a video? No. The light is rendered live on the phone, never loops and responds to touch.
 - Does it need an account or internet? No account. It works offline.
 - What are the 9 Solfeggio frequencies? 174, 285, 396, 417, 528, 639, 741, 852 and 963 Hz. The original six (396–852 Hz) became known through Leonard Horowitz's 1999 book Healing Codes for the Biological Apocalypse, which credits Joseph Puleo; they are not medieval, though they borrow the names of medieval singing syllables.
