@@ -1,6 +1,6 @@
 # Gemflow
 
-> Gemflow: Crystal Energy is a meditation app for iPhone and Android. It shows five living gemstones (ruby, citrine, emerald, sapphire, amethyst) as real-time light on your phone. You breathe with the light in a guided meditation of 1 to 20 minutes, with recorded music and one Solfeggio frequency tone per stone (396, 528, 639, 741, 963 Hz). Available on the App Store and Google Play.
+> Gemflow: Crystal Energy is a meditation app for iPhone and Android. It shows seven living gemstones (ruby, carnelian, citrine, emerald, sapphire, lapis lazuli, amethyst) as real-time light on your phone. You breathe with the light in a guided meditation of 1 to 20 minutes, with recorded music and one Solfeggio frequency tone per stone (396, 528, 639, 741, 963 Hz). Available on the App Store and Google Play.
 
 Gemflow is made by an independent developer in Australia. It is for relaxation, meditation, mindful breathing and ritual. It is not a medical product and does not diagnose, treat or cure anything; the site says plainly where research on frequencies and crystals is thin.
 
@@ -11,7 +11,7 @@ Gemflow is made by an independent developer in Australia. It is for relaxation, 
 - Sound: guqin we recorded ourselves, real singing bowls and ocean waves. Beneath them, the stone's own frequency tone, mixed very softly (about 40 dB below the music), so it is barely audible. One button turns all sound off.
 - iPhone: save your stone as a Live Photo for your Lock Screen.
 - Android: set your stone as a live wallpaper, and optionally let it glow full-screen on incoming calls (Android 10 or newer). Gemflow never blocks, records or rejects calls.
-- Price: free to download. The first time you open it, one stone chooses you and is yours to keep, free. Other stones are one-time purchases, or all five together. No subscription, no ads.
+- Price: free to download. The first time you open it, one stone chooses you and is yours to keep, free. Other stones are one-time purchases, or all seven together. No subscription, no ads.
 - Privacy: no account, no ads, no analytics. Works offline. Everything stays on the phone.
 - Availability: iPhone, App Store: https://apps.apple.com/app/id6825692628. Android, Google Play: https://play.google.com/store/apps/details?id=com.gemflowcrystal.app.
 
@@ -81,7 +81,7 @@ Each stone pairs with one chakra color and one Solfeggio tone. The pairings foll
 
 ## Quick facts
 
-- What is Gemflow? A meditation app for iPhone and Android with five living gemstones, guided breathing, recorded music and one Solfeggio tone per stone.
+- What is Gemflow? A meditation app for iPhone and Android with seven living gemstones, guided breathing, recorded music and one Solfeggio tone per stone.
 - Which stone has which frequency in Gemflow? Ruby 396 Hz, citrine 528 Hz, emerald 639 Hz, sapphire 741 Hz, amethyst 963 Hz.
 - Which chakra goes with each Gemflow stone? Ruby root, citrine solar plexus, emerald heart, sapphire throat, amethyst crown.
 - Is Gemflow free? Free to download, with one stone free to keep. Other stones are one-time purchases. No subscription and no ads.
