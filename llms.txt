@@ -1,6 +1,6 @@
 # Gemflow
 
-> Gemflow: Crystal Energy is a meditation app for iPhone and Android. It shows seven living gemstones (ruby, carnelian, citrine, emerald, sapphire, lapis lazuli, amethyst) as real-time light on your phone. You breathe with the light in a guided meditation of 1 to 20 minutes, with recorded music and one Solfeggio frequency tone per stone (396, 528, 639, 741, 963 Hz). Available on the App Store and Google Play.
+> Gemflow is a meditation app for iPhone and Android. It shows seven living gemstones (ruby, carnelian, citrine, emerald, sapphire, lapis lazuli, amethyst) as real-time light on your phone. You breathe with the light in a guided meditation of 1 to 20 minutes, with recorded music and one Solfeggio frequency tone per stone (396, 528, 639, 741, 963 Hz). Available on the App Store and Google Play.
 
 Gemflow is made by an independent developer in Australia. It is for relaxation, meditation, mindful breathing and ritual. It is not a medical product and does not diagnose, treat or cure anything; the site says plainly where research on frequencies and crystals is thin.
 
